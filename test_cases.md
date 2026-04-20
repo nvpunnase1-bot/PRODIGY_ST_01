@@ -72,7 +72,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_08 (Positive)
+### Test_Case_ID: TC_ID_08
 **Test Description:** Verify addition of two positive numbers  
 **Precondition:** Calculator is launched and display shows 0  
 **Test Steps:**
@@ -108,7 +108,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_11 (Negative)
+### Test_Case_ID: TC_ID_11
 **Test Description:** Verify addition with invalid input  
 **Precondition:** Calculator is launched and display shows 0  
 **Test Steps:**
@@ -120,7 +120,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_12 (Edge)
+### Test_Case_ID: TC_ID_12
 **Test Description:** Verify addition of large numbers  
 **Precondition:** Calculator is launched and display shows 0  
 **Test Steps:**
@@ -132,7 +132,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_13 (Positive)
+### Test_Case_ID: TC_ID_13
 **Test Description:** Verify subtraction of two numbers  
 **Precondition:** Calculator is launched and display shows 0  
 **Test Steps:**
@@ -177,7 +177,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_17 (Negative)
+### Test_Case_ID: TC_ID_17
 **Test Description:** Verify subtraction with symbol  
 **Test Steps:**
 1. Enter @  
@@ -188,7 +188,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_18 (Edge)
+### Test_Case_ID: TC_ID_18
 **Test Description:** Verify subtraction (larger from smaller)  
 **Test Steps:**
 1. Enter 3  
@@ -210,7 +210,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_20 (Positive)
+### Test_Case_ID: TC_ID_20
 **Test Description:** Verify multiplication  
 **Test Steps:**
 1. Enter 4  
@@ -243,7 +243,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_23 (Negative)
+### Test_Case_ID: TC_ID_23
 **Test Description:** Verify multiplication with text  
 **Test Steps:**
 1. Enter abc  
@@ -264,7 +264,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_25 (Edge)
+### Test_Case_ID: TC_ID_25
 **Test Description:** Verify multiplication of large numbers  
 **Test Steps:**
 1. Enter 99999  
@@ -286,7 +286,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_27 (Positive)
+### Test_Case_ID: TC_ID_27
 **Test Description:** Verify division  
 **Test Steps:**
 1. Enter 10  
@@ -308,7 +308,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_29 (Negative)
+### Test_Case_ID: TC_ID_29
 **Test Description:** Verify division by zero  
 **Test Steps:**
 1. Enter 5  
@@ -319,7 +319,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_30 (Negative)
+### Test_Case_ID: TC_ID_30 
 **Test Description:** Verify division with text  
 **Test Steps:**
 1. Enter xyz  
@@ -330,7 +330,7 @@
 
 ---
 
-### Test_Case_ID: TC_ID_31 (Edge)
+### Test_Case_ID: TC_ID_31
 **Test Description:** Verify zero divided by number  
 **Test Steps:**
 1. Enter 0  
